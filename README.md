@@ -3,7 +3,7 @@
 <div align="center">
 
 ![DevOps Banner](https://img.shields.io/badge/DevOps-100%20Days%20Challenge-blue?style=for-the-badge&logo=devbox)
-![Progress](https://img.shields.io/badge/Progress-15%20%2F%20100%20Days-green?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-31%20%2F%20100%20Days-green?style=for-the-badge)
 ![KodeKloud](https://img.shields.io/badge/Platform-KodeKloud-orange?style=for-the-badge&logo=kubernetes)
 
 *Learning DevOps tools and practices through hands-on labs*
@@ -102,26 +102,26 @@ Every day file uses the same layout:
 | 13 | [IPtables Installation And Configuration](./days/DAY13/task-13-iptables-installation-and-configuration.md) | Host firewall | ✅ Done |
 | 14 | [Linux Process Troubleshooting](./days/DAY14/task-14-linux-process-troubleshooting.md) | Process and port triage | ✅ Done |
 | 15 | [**Terraform & AWS Cloud**](./days/DAY15/task-15-terraform-aws-cloud.md) | TLS for web servers | ✅ Done |
-| 16 | [Install and Configure Nginx as an LBR](./days/DAY16/task-16-install-and-configure-nginx-as-an-lbr.md) | Load balancing | ⬜ Pending |
-| 17 | [Install and Configure PostgreSQL](./days/DAY17/task-17-install-and-configure-postgresql.md) | PostgreSQL admin | ⬜ Pending |
-| 18 | [Configure LAMP server](./days/DAY18/task-18-configure-lamp-server.md) | LAMP stack | ⬜ Pending |
-| 19 | [Install and Configure Web Application](./days/DAY19/task-19-install-and-configure-web-application.md) | Multi-site Apache | ⬜ Pending |
-| 20 | [Configure Nginx + PHP-FPM Using Unix Socket](./days/DAY20/task-20-configure-nginx-php-fpm-using-unix-socket.md) | Nginx and PHP-FPM | ⬜ Pending |
+| 16 | [Install and Configure Nginx as an LBR](./days/DAY16/task-16-install-and-configure-nginx-as-an-lbr.md) | Load balancing | ✅ Done |
+| 17 | [Install and Configure PostgreSQL](./days/DAY17/task-17-install-and-configure-postgresql.md) | PostgreSQL admin | ✅ Done |
+| 18 | [Configure LAMP server](./days/DAY18/task-18-configure-lamp-server.md) | LAMP stack | ✅ Done |
+| 19 | [Install and Configure Web Application](./days/DAY19/task-19-install-and-configure-web-application.md) | Multi-site Apache | ✅ Done |
+| 20 | [Configure Nginx + PHP-FPM Using Unix Socket](./days/DAY20/task-20-configure-nginx-php-fpm-using-unix-socket.md) | Nginx and PHP-FPM | ✅ Done |
 
 #### **🔀 Version Control & Git (Days 21-34)**
 | Day | Topic | Focus Area | Status |
 |:---:|-------|------------|:------:|
-| 21 | [Set Up Git Repository on Storage Server](./days/DAY21/task-21-set-up-git-repository-on-storage-server.md) | Bare repositories | ⬜ Pending |
-| 22 | [Clone Git Repository on Storage Server](./days/DAY22/task-22-clone-git-repository-on-storage-server.md) | Cloning repos | ⬜ Pending |
-| 23 | [Fork a Git Repository](./days/DAY23/task-23-fork-a-git-repository.md) | Forking in Gitea | ⬜ Pending |
-| 24 | [Git Create Branches](./days/DAY24/task-24-git-create-branches.md) | Branching | ⬜ Pending |
-| 25 | [Git Merge Branches](./days/DAY25/task-25-git-merge-branches.md) | Merging and pushing | ⬜ Pending |
-| 26 | [Git Manage Remotes](./days/DAY26/task-26-git-manage-remotes.md) | Git remotes | ⬜ Pending |
-| 27 | [Git Revert Some Changes](./days/DAY27/task-27-git-revert-some-changes.md) | Reverting commits | ⬜ Pending |
-| 28 | [Git Cherry Pick](./days/DAY28/task-28-git-cherry-pick.md) | Cherry-picking | ⬜ Pending |
-| 29 | [Manage Git Pull Requests](./days/DAY29/task-29-manage-git-pull-requests.md) | Pull requests | ⬜ Pending |
-| 30 | [Git Hard Reset](./days/DAY30/task-30-git-hard-reset.md) | Hard reset | ⬜ Pending |
-| 31 | [Git Stash](./days/DAY31/task-31-git-stash.md) | Stashing | ⬜ Pending |
+| 21 | [Set Up Git Repository on Storage Server](./days/DAY21/task-21-set-up-git-repository-on-storage-server.md) | Bare repositories | ✅ Done |
+| 22 | [Clone Git Repository on Storage Server](./days/DAY22/task-22-clone-git-repository-on-storage-server.md) | Cloning repos | ✅ Done |
+| 23 | [Fork a Git Repository](./days/DAY23/task-23-fork-a-git-repository.md) | Forking in Gitea | ✅ Done |
+| 24 | [Git Create Branches](./days/DAY24/task-24-git-create-branches.md) | Branching | ✅ Done |
+| 25 | [Git Merge Branches](./days/DAY25/task-25-git-merge-branches.md) | Merging and pushing | ✅ Done |
+| 26 | [Git Manage Remotes](./days/DAY26/task-26-git-manage-remotes.md) | Git remotes | ✅ Done|
+| 27 | [Git Revert Some Changes](./days/DAY27/task-27-git-revert-some-changes.md) | Reverting commits | ✅ Done |
+| 28 | [Git Cherry Pick](./days/DAY28/task-28-git-cherry-pick.md) | Cherry-picking | ✅ Done |
+| 29 | [Manage Git Pull Requests](./days/DAY29/task-29-manage-git-pull-requests.md) | Pull requests | ✅ Done |
+| 30 | [Git Hard Reset](./days/DAY30/task-30-git-hard-reset.md) | Hard reset | ✅ Done|
+| 31 | [Git Stash](./days/DAY31/task-31-git-stash.md) | Stashing | ✅ Done|
 | 32 | [Git Rebase](./days/DAY32/task-32-git-rebase.md) | Rebasing | ⬜ Pending |
 | 33 | [Resolve Git Merge Conflicts](./days/DAY33/task-33-resolve-git-merge-conflicts.md) | Conflict resolution | ⬜ Pending |
 | 34 | [Git Hook](./days/DAY34/task-34-git-hook.md) | Git hooks | ⬜ Pending |
