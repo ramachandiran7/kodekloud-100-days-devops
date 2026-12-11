@@ -86,7 +86,7 @@ kubectl logs webserver -c sidecar-container
 
 ## 📸 Screenshot Verification
 
-![Day 55 Verification](./screenshots/day55.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

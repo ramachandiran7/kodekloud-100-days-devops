@@ -108,7 +108,7 @@ kubectl exec secret-devops -c secret-container-devops -- cat /opt/demo/official.
 
 ## 📸 Screenshot Verification
 
-![Day 62 Verification](./screenshots/day62.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

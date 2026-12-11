@@ -108,7 +108,7 @@ terraform apply -auto-approve
 
 ## 📸 Screenshot Verification
 
-![Day 96 Verification](./screenshots/day96.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

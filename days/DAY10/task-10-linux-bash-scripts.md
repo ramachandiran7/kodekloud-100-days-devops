@@ -115,7 +115,7 @@ ssh clint@stbkp01 "ls -l /backup/xfusioncorp_ecommerce.zip"
 
 ## 📸 Screenshot Verification
 
-![Day 10 Verification](./screenshots/day10.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

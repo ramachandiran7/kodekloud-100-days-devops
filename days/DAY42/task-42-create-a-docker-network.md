@@ -70,7 +70,7 @@ docker network inspect <NAME>           # driver macvlan, subnet, gateway correc
 
 ## 📸 Screenshot Verification
 
-![Day 42 Verification](./screenshots/day42.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

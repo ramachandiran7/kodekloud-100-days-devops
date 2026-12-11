@@ -102,7 +102,7 @@ ansible -i inventory all -a "rpm -q samba"
 
 ## 📸 Screenshot Verification
 
-![Day 87 Verification](./screenshots/day87.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

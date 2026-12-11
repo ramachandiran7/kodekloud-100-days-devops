@@ -58,7 +58,7 @@ which ansible                        # normally /usr/local/bin/ansible
 
 ## 📸 Screenshot Verification
 
-![Day 08 Verification](./screenshots/day08.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

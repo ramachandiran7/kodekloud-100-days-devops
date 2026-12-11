@@ -78,7 +78,7 @@ git -C /opt/<NAME>.git rev-parse --is-bare-repository      # true
 
 ## 📸 Screenshot Verification
 
-![Day 21 Verification](./screenshots/day21.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

@@ -204,7 +204,7 @@ curl http://stapp03:<PORT>/index.php
 
 ## 📸 Screenshot Verification
 
-![Day 20 Verification](./screenshots/day20.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

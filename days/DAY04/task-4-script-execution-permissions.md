@@ -75,7 +75,7 @@ ls -l /tmp/xfusioncorp.sh            # after
 
 ## 📸 Screenshot Verification
 
-![Day 04 Verification](./screenshots/day04.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

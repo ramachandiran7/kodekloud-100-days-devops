@@ -169,7 +169,7 @@ kubectl get all -n iron-namespace-datacenter
 
 ## 📸 Screenshot Verification
 
-![Day 63 Verification](./screenshots/day63.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

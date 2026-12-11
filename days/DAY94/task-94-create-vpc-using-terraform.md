@@ -65,7 +65,7 @@ terraform init && terraform validate && terraform plan && terraform apply -auto-
 
 ## 📸 Screenshot Verification
 
-![Day 94 Verification](./screenshots/day94.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

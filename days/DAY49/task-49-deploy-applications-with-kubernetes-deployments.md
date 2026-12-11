@@ -83,7 +83,7 @@ kubectl get pods
 
 ## 📸 Screenshot Verification
 
-![Day 49 Verification](./screenshots/day49.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

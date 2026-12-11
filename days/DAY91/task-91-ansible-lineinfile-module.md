@@ -128,7 +128,7 @@ ansible -i inventory all -a "cat /var/www/html/index.html"
 
 ## 📸 Screenshot Verification
 
-![Day 91 Verification](./screenshots/day91.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

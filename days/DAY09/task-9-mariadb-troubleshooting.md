@@ -91,7 +91,7 @@ mysql -e "SHOW DATABASES;"
 
 ## 📸 Screenshot Verification
 
-![Day 09 Verification](./screenshots/day09.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

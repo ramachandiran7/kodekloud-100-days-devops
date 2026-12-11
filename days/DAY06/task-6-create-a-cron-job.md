@@ -87,7 +87,7 @@ sleep 300; cat /tmp/cron_text        # prints: hello
 
 ## 📸 Screenshot Verification
 
-![Day 06 Verification](./screenshots/day06.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

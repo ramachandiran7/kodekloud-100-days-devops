@@ -85,7 +85,7 @@ kubectl logs print-envars-greeting
 
 ## 📸 Screenshot Verification
 
-![Day 57 Verification](./screenshots/day57.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

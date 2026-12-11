@@ -109,7 +109,7 @@ curl http://localhost:<PORT>/cluster/
 
 ## 📸 Screenshot Verification
 
-![Day 19 Verification](./screenshots/day19.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

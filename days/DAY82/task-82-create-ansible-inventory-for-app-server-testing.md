@@ -63,7 +63,7 @@ ansible -i inventory stapp03 -m ping             # "pong"
 
 ## 📸 Screenshot Verification
 
-![Day 82 Verification](./screenshots/day82.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

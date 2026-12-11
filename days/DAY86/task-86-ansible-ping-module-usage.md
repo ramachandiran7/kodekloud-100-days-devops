@@ -72,7 +72,7 @@ ansible stapp03 -i /home/thor/ansible/inventory -m ping
 
 ## 📸 Screenshot Verification
 
-![Day 86 Verification](./screenshots/day86.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

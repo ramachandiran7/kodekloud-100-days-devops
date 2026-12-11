@@ -143,7 +143,7 @@ terraform plan
 
 ## 📸 Screenshot Verification
 
-![Day 99 Verification](./screenshots/day99.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

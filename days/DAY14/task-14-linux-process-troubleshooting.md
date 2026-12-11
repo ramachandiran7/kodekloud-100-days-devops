@@ -125,7 +125,7 @@ curl -I http://stapp01:<PORT>; curl -I http://stapp02:<PORT>; curl -I http://sta
 
 ## 📸 Screenshot Verification
 
-![Day 14 Verification](./screenshots/day14.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

@@ -73,7 +73,7 @@ docker images | grep busybox            # both tags, same IMAGE ID
 
 ## 📸 Screenshot Verification
 
-![Day 38 Verification](./screenshots/day38.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

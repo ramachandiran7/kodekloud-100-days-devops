@@ -132,7 +132,7 @@ curl -k https://<APP_IP>/                    # Welcome!
 
 ## 📸 Screenshot Verification
 
-![Day 15 Verification](./screenshots/day15.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

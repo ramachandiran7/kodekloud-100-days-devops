@@ -119,7 +119,7 @@ docker exec <CONTAINER> service apache2 status
 
 ## 📸 Screenshot Verification
 
-![Day 40 Verification](./screenshots/day40.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

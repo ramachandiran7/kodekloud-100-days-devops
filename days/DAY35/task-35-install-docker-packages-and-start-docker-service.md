@@ -101,7 +101,7 @@ docker run --rm hello-world
 
 ## 📸 Screenshot Verification
 
-![Day 35 Verification](./screenshots/day35.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

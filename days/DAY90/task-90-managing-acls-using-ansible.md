@@ -150,7 +150,7 @@ ansible stapp01 -i inventory -b -a "getfacl /opt/dba/blog.txt"
 
 ## 📸 Screenshot Verification
 
-![Day 90 Verification](./screenshots/day90.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

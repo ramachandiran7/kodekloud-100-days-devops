@@ -80,7 +80,7 @@ kubectl describe pod httpd-pod
 
 ## 📸 Screenshot Verification
 
-![Day 50 Verification](./screenshots/day50.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

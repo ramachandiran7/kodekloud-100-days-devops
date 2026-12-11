@@ -83,7 +83,7 @@ curl http://localhost:6400              # shows /opt/itadmin content
 
 ## 📸 Screenshot Verification
 
-![Day 44 Verification](./screenshots/day44.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

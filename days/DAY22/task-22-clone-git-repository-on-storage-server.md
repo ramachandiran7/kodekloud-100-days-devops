@@ -63,7 +63,7 @@ ls -la
 
 ## 📸 Screenshot Verification
 
-![Day 22 Verification](./screenshots/day22.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

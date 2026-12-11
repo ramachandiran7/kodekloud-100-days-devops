@@ -102,7 +102,7 @@ git status
 
 ## 📸 Screenshot Verification
 
-![Day 31 Verification](./screenshots/day31.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

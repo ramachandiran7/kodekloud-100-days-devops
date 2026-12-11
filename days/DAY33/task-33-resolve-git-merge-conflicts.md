@@ -115,7 +115,7 @@ git push origin master
 
 ## 📸 Screenshot Verification
 
-![Day 33 Verification](./screenshots/day33.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

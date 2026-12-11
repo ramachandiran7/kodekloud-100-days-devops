@@ -115,7 +115,7 @@ terraform output
 
 ## 📸 Screenshot Verification
 
-![Day 100 Verification](./screenshots/day100.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

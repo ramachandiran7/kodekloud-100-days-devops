@@ -105,7 +105,7 @@ ansible -i inventory all -a "ls -l /opt/app.txt"
 
 ## 📸 Screenshot Verification
 
-![Day 85 Verification](./screenshots/day85.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

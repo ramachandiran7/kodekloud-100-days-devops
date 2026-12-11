@@ -97,7 +97,7 @@ kubectl get deploy,pods,svc
 
 ## 📸 Screenshot Verification
 
-![Day 56 Verification](./screenshots/day56.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

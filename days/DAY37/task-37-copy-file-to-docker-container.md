@@ -81,7 +81,7 @@ docker exec <CONTAINER> md5sum /opt/nautilus.txt.gpg    # checksums match
 
 ## 📸 Screenshot Verification
 
-![Day 37 Verification](./screenshots/day37.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

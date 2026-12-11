@@ -74,7 +74,7 @@ kubectl describe deployment nginx-deployment
 
 ## 📸 Screenshot Verification
 
-![Day 51 Verification](./screenshots/day51.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

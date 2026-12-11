@@ -64,7 +64,7 @@ docker ps -a --filter name=<NAME>
 
 ## 📸 Screenshot Verification
 
-![Day 36 Verification](./screenshots/day36.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

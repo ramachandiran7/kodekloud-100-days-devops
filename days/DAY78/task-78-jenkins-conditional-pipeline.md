@@ -75,7 +75,7 @@ curl http://stlb01
 
 ## 📸 Screenshot Verification
 
-![Day 78 Verification](./screenshots/day78.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

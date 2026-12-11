@@ -131,7 +131,7 @@ systemctl restart nginx
 
 ## 📸 Screenshot Verification
 
-![Day 16 Verification](./screenshots/day16.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

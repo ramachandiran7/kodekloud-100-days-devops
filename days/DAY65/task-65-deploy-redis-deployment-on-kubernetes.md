@@ -108,7 +108,7 @@ kubectl exec deploy/redis-deployment -- ls /redis-master
 
 ## 📸 Screenshot Verification
 
-![Day 65 Verification](./screenshots/day65.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

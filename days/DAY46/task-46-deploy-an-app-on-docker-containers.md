@@ -111,7 +111,7 @@ curl -I http://localhost:6100
 
 ## 📸 Screenshot Verification
 
-![Day 46 Verification](./screenshots/day46.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

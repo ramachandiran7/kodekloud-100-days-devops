@@ -110,7 +110,7 @@ ansible -i inventory all -a "systemctl is-enabled httpd"
 
 ## 📸 Screenshot Verification
 
-![Day 89 Verification](./screenshots/day89.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

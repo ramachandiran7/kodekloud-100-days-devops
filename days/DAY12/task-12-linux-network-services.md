@@ -167,7 +167,7 @@ curl -I http://jump-host:<PORT>              # HTTP/1.1 200 OK
 
 ## 📸 Screenshot Verification
 
-![Day 12 Verification](./screenshots/day12.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

@@ -104,7 +104,7 @@ git log --oneline --graph --all         # straight line, no merge commits
 
 ## 📸 Screenshot Verification
 
-![Day 32 Verification](./screenshots/day32.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

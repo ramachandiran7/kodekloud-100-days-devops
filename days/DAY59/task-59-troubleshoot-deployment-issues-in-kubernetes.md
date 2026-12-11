@@ -83,7 +83,7 @@ kubectl rollout status deployment/redis-deployment
 
 ## 📸 Screenshot Verification
 
-![Day 59 Verification](./screenshots/day59.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

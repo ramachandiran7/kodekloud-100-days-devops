@@ -124,7 +124,7 @@ curl http://stapp01:<APACHE_PORT>
 
 ## 📸 Screenshot Verification
 
-![Day 88 Verification](./screenshots/day88.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

@@ -122,7 +122,7 @@ docker run -d --name t1 -p 8080:8080 <TAG>; curl -I http://localhost:8080; docke
 
 ## 📸 Screenshot Verification
 
-![Day 45 Verification](./screenshots/day45.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

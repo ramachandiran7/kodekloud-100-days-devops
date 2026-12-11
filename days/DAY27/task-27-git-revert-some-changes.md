@@ -89,7 +89,7 @@ git show --stat HEAD
 
 ## 📸 Screenshot Verification
 
-![Day 27 Verification](./screenshots/day27.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

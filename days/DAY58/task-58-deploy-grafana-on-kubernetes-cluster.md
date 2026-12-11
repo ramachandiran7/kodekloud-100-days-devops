@@ -97,7 +97,7 @@ kubectl get pods,svc
 
 ## 📸 Screenshot Verification
 
-![Day 58 Verification](./screenshots/day58.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

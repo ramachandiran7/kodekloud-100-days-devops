@@ -71,7 +71,7 @@ git log --oneline -1 <NEW_BRANCH>      # same commit hash as master
 
 ## 📸 Screenshot Verification
 
-![Day 24 Verification](./screenshots/day24.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

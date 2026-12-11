@@ -123,7 +123,7 @@ git fetch --tags && git tag
 
 ## 📸 Screenshot Verification
 
-![Day 34 Verification](./screenshots/day34.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

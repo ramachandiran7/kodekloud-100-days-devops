@@ -107,7 +107,7 @@ docker logs <CONTAINER>
 
 ## 📸 Screenshot Verification
 
-![Day 47 Verification](./screenshots/day47.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

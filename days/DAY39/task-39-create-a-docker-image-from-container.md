@@ -65,7 +65,7 @@ docker images | grep <NAME>
 
 ## 📸 Screenshot Verification
 
-![Day 39 Verification](./screenshots/day39.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

@@ -123,7 +123,7 @@ git status                              # "up to date with origin/master"
 
 ## 📸 Screenshot Verification
 
-![Day 25 Verification](./screenshots/day25.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

@@ -53,7 +53,7 @@ _(see the final step above — that command doubles as the check)_
 
 ## 📸 Screenshot Verification
 
-![Day 76 Verification](./screenshots/day76.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

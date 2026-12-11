@@ -124,7 +124,7 @@ ansible -i inventory all -a "ls -l /opt/data"
 
 ## 📸 Screenshot Verification
 
-![Day 93 Verification](./screenshots/day93.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

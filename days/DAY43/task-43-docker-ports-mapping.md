@@ -66,7 +66,7 @@ curl -I http://localhost:<HOST_PORT>
 
 ## 📸 Screenshot Verification
 
-![Day 43 Verification](./screenshots/day43.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

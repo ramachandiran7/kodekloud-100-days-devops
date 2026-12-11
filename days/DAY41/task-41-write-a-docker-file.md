@@ -103,7 +103,7 @@ docker rm -f apache-test                # clean up the test
 
 ## 📸 Screenshot Verification
 
-![Day 41 Verification](./screenshots/day41.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

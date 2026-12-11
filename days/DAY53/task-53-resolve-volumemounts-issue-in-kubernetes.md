@@ -72,7 +72,7 @@ kubectl cp /home/thor/index.php nginx-phpfpm:/var/www/html/index.php -c nginx-co
 
 ## 📸 Screenshot Verification
 
-![Day 53 Verification](./screenshots/day53.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

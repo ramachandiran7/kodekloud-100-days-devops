@@ -118,7 +118,7 @@ kubectl get pv,pvc,pod,svc
 
 ## 📸 Screenshot Verification
 
-![Day 60 Verification](./screenshots/day60.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

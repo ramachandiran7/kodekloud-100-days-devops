@@ -111,7 +111,7 @@ ssh loki@stlb01 "curl -m 5 http://jump-host:<PORT>"
 
 ## 📸 Screenshot Verification
 
-![Day 13 Verification](./screenshots/day13.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

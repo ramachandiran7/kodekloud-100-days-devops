@@ -99,7 +99,7 @@ kubectl logs -f deployment/ic-deploy-datacenter -c ic-main-datacenter
 
 ## 📸 Screenshot Verification
 
-![Day 61 Verification](./screenshots/day61.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

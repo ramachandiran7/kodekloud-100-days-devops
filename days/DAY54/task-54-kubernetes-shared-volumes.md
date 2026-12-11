@@ -86,7 +86,7 @@ kubectl exec volume-share-nautilus -c volume-container-nautilus-2 -- cat /tmp/ga
 
 ## 📸 Screenshot Verification
 
-![Day 54 Verification](./screenshots/day54.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

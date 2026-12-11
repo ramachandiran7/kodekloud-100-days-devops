@@ -66,7 +66,7 @@ ssh banner@stapp03 hostname
 
 ## 📸 Screenshot Verification
 
-![Day 07 Verification](./screenshots/day07.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

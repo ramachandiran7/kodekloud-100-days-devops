@@ -183,7 +183,7 @@ kubectl get deploy,pods,svc             # 1 master, 2 slaves, 3 frontends Runnin
 
 ## 📸 Screenshot Verification
 
-![Day 67 Verification](./screenshots/day67.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

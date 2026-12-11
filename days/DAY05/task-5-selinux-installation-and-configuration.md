@@ -73,7 +73,7 @@ grep ^SELINUX= /etc/selinux/config   # SELINUX=disabled
 
 ## 📸 Screenshot Verification
 
-![Day 05 Verification](./screenshots/day05.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

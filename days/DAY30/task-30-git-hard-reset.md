@@ -105,7 +105,7 @@ git ls-remote origin                    # remote master == your <HASH>
 
 ## 📸 Screenshot Verification
 
-![Day 30 Verification](./screenshots/day30.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

@@ -70,7 +70,7 @@ id <USER>
 
 ## 📸 Screenshot Verification
 
-![Day 02 Verification](./screenshots/day02.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

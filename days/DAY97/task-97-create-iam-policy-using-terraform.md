@@ -84,7 +84,7 @@ terraform show
 
 ## 📸 Screenshot Verification
 
-![Day 97 Verification](./screenshots/day97.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

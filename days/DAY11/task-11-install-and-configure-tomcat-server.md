@@ -113,7 +113,7 @@ curl http://stapp03:<PORT>
 
 ## 📸 Screenshot Verification
 
-![Day 11 Verification](./screenshots/day11.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

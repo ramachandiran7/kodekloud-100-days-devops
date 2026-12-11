@@ -96,7 +96,7 @@ ansible-playbook -i inventory playbook.yml
 
 ## 📸 Screenshot Verification
 
-![Day 84 Verification](./screenshots/day84.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 

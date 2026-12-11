@@ -96,7 +96,7 @@ ssh root@stapp01                     # must say: Permission denied
 
 ## 📸 Screenshot Verification
 
-![Day 03 Verification](./screenshots/day03.png)
+📂 [**View screenshots for this task**](./screenshots/)
 
 ---
 
