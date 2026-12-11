@@ -98,7 +98,7 @@ git ls-remote <REMOTE_NAME>             # shows refs/heads/master with your comm
 
 ## 📸 Screenshot Verification
 
-![Day 26 Verification](./screenshots/day26.png)
+![Day 26 Verification](./screenshots/)
 
 ---
 
